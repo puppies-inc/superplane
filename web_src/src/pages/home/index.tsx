@@ -306,7 +306,7 @@ function PageHeader({
   const description =
     activeTab === "custom-components"
       ? "Bundles let you group multiple Components into a single reusable unit."
-      : "Overview of all mapped automations across your organization.";
+      : "THIS IS A MAJOR CHANGE.";
   const buttonText = activeTab === "custom-components" ? "New Bundle" : "New Canvas";
   const canCreate = activeTab === "custom-components" ? canCreateBlueprints : canCreateCanvases;
   const createMessage =
